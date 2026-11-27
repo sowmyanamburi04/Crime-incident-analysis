@@ -1,0 +1,7 @@
+KEY INSIGHTS:
+DUI is the most frequent crime type, with 353 reported incidents.
+North district records the highest number of crimes, with 696 incidents.
+Night is the peak crime period, with 1,672 incidents, representing approximately 33% of total cases.
+DUI has the highest recorded property loss, approximately $7.33 million.
+North-East has the highest average crime severity score at approximately 2.61.
+North district should receive increased police attention because it has the highest crime volume, while North-East requires attention because it has the highest average crime severity.
